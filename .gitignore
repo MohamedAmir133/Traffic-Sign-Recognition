@@ -62,6 +62,7 @@ docs/*
 !docs/Detailed report.pdf
 !docs/Document2_Two_Hour_Extension.pdf
 !docs/Document1_Project_Brief.pdf
+!docs/stallkampetal_gtsrb_nn_si2012.pdf
 notebooks/
 *.ipynb
 .ipynb_checkpoints/
