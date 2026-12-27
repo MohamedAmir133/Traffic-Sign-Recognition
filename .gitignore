@@ -59,6 +59,9 @@ results/*
 tests/
 docs/*
 !docs/V10_DESIGN.md
+!docs/Detailed report.pdf
+!docs/Document2_Two_Hour_Extension.pdf
+!docs/Document1_Project_Brief.pdf
 notebooks/
 *.ipynb
 .ipynb_checkpoints/
